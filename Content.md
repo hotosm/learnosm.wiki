@@ -1,1 +1,1 @@
-@todo
+@todo, [see Issue #9](https://github.com/hotosm/learnosm/issues/9)
