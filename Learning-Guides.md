@@ -30,12 +30,12 @@
 >[Advanced Guide Preface] (https://docs.google.com/a/hotosm.org/document/d/1Mck1Jp9Vr10oJA9asIwfJ2qZMFc2ZPY435Pdjh0N9A4/edit)
 ##Advanced
 >1. [PostGIS Configuration] (https://docs.google.com/document/d/15eMNKZlOxxiXaHtsMjVHzridjXVgQxWkvqUlwzhveS4/edit)
->2. [Cartography with TileMill] (https://docs.google.com/document/d/1EJ1H6bHtoCHjsDhxh38HoxUtRDP0nmPWIwMTIQLL4c8/edit)
->3. [Putting Maps on a Website] (https://docs.google.com/document/d/1o1SnIvkHpWbcLTH5PTKQ2vziTJlIGQB7iVe2K04cBYA/edit)
->4. [Github Sharing] (https://docs.google.com/document/d/1pbj2T7AlGrCxjDkGtCGmVHVezWbfweqlNXoXbGFHVKE/edit)
->5. [WMS Service Configuration] (https://docs.google.com/document/d/1rrofbdKt4haHsL4pkvMT55zvbInfMrjSDekHASquFPY/edit)
->6. [Private Data Storage Configuration] (https://docs.google.com/document/d/1smr24okk1z8oOXqK_-wGyaMr44MLj5_zqCstk1D22Y0/edit)
->7. [Projections and File Types] (https://docs.google.com/document/d/1uvW2wXsYwkqodZSpQdpHkJsnCVNSXqjTzwHM-1xQ6ZI/edit)
+>2. [Cartography with TileMill] (https://docs.google.com/document/d/1smr24okk1z8oOXqK_-wGyaMr44MLj5_zqCstk1D22Y0/edit)
+>3. [Putting Maps on a Website] (https://docs.google.com/document/d/1EJ1H6bHtoCHjsDhxh38HoxUtRDP0nmPWIwMTIQLL4c8/edit)
+>4. [Github Sharing] (https://docs.google.com/document/d/1rrofbdKt4haHsL4pkvMT55zvbInfMrjSDekHASquFPY/edit)
+>5. [WMS Service Configuration] (https://docs.google.com/document/d/1pbj2T7AlGrCxjDkGtCGmVHVezWbfweqlNXoXbGFHVKE/edit)
+>6. [Private Data Storage Configuration] (https://docs.google.com/document/d/1uvW2wXsYwkqodZSpQdpHkJsnCVNSXqjTzwHM-1xQ6ZI/edit)
+>7. [Projections and File Types] (https://docs.google.com/document/d/1o1SnIvkHpWbcLTH5PTKQ2vziTJlIGQB7iVe2K04cBYA/edit)
 >8. [SQLite Database]
 >9. [Virtual Machine Setup] (https://docs.google.com/document/d/1z-GagSFxpdsIUYXybl-h95u8RNsl-85PZynLTxbVmww/edit)
 
