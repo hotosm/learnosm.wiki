@@ -40,6 +40,6 @@
 >9. [Virtual Machine Setup] (https://docs.google.com/document/d/1z-GagSFxpdsIUYXybl-h95u8RNsl-85PZynLTxbVmww/edit)
 
 ##Additional Fun
-> [Mapping Partay!] (https://docs.google.com/a/hotosm.org/document/d/1XeyVve6tZE_-IIe1jgtXMjNRWLRPUf5yPaX8_P1gFOQ/edit)
-> [OSM Resources] (https://github.com/hotosm/hot-indo/blob/master/OSMResources.md)
+* [Mapping Partay!] (https://docs.google.com/a/hotosm.org/document/d/1XeyVve6tZE_-IIe1jgtXMjNRWLRPUf5yPaX8_P1gFOQ/edit)
+* [OSM Resources] (https://github.com/hotosm/hot-indo/blob/master/OSMResources.md)
 
