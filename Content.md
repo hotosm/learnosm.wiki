@@ -1,8 +1,9 @@
 @todo, [see Issue #9](https://github.com/hotosm/learnosm/issues/9)
 ##[Learn OSM Homepage] (https://docs.google.com/document/d/1RfU5YhGj96LMcZliGa-mWu-xHSg1vOBQ8xSeAjZseQQ/edit)
 
+>[Beginner Guide Preface] (https://docs.google.com/a/hotosm.org/document/d/1ThW5uU4f_vwGA6NY4rL4os0fahKT-JP-ucS6pe9D7aM/edit)
+
 >##Beginner
->0.[Beginner Guide Preface] (https://docs.google.com/a/hotosm.org/document/d/1ThW5uU4f_vwGA6NY4rL4os0fahKT-JP-ucS6pe9D7aM/edit)
 >1. [Introduction to OSM] (https://docs.google.com/document/d/1tYbnS4aACtfnmzczdE1lQZZBm3pCcuwJ7-a2ZLTUNSA/edit)
 >2. [Starting OSM] (https://docs.google.com/document/d/10668sDvcJe1Tdi4ZKpF1mRn7EELYkNfOvNnnpOoVL-g/edit)
 >3. [Editing with Potlatch] (https://docs.google.com/document/d/16F7ZGAjryutA5TBPLulhTASFBiXX19ZZ-40EuUcddEw/edit)
@@ -15,8 +16,9 @@
 >10. [Imagery Offset] (https://docs.google.com/document/d/1rdwKkNXLnioyogJFxxspDIha0GI97xbOFxDfeL_ZNPs/edit)
 >11. [Moving Forward] (https://docs.google.com/document/d/11nG99F4ukGj9fjnfyhDvFfB9RPYkusjBiHCNjTNzRR0/edit)
 
+>[Intermediate Guide Preface] (https://docs.google.com/document/d/1mKuSWPsydKqmlE4cjVX1LEHHDntHgC3PCw_mTMxIMho/edit)
+
 >##Intermediate
->0. [Intermediate Guide Preface] (https://docs.google.com/document/d/1mKuSWPsydKqmlE4cjVX1LEHHDntHgC3PCw_mTMxIMho/edit)
 >1. [Editing in Detail] (https://docs.google.com/document/d/1BnvIEX9fUn3HegkG8Sf9Dc9Hg9rYzYqDxfhAXSfPX8s/edit)
 >2. [Conflict Resolution] (https://docs.google.com/document/d/1khaW1pFEzaQ338NQlMEeGXP3531XjayAxdLvyhpkU_w/edit)
 >3. [Using Orbview Imagery in JOSM] ()
