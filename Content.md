@@ -1,5 +1,4 @@
 @todo, [see Issue #9](https://github.com/hotosm/learnosm/issues/9)
-
 ##[Learn OSM Homepage] (https://docs.google.com/document/d/1RfU5YhGj96LMcZliGa-mWu-xHSg1vOBQ8xSeAjZseQQ/edit)
 
 >##Beginner
