@@ -9,7 +9,7 @@
 >3. [Editing with Potlatch] (https://docs.google.com/document/d/1x3CjT9i-AqSi9wPPZp2mEcZDAffS4HP9x7I724TZ1vE/edit)
 >4. [Getting Started with JOSM] (https://docs.google.com/document/d/1j-h2ke5rAc9wmg5O8dTRnokxoL4LhO6r6SnDpW4Y-ig/edit)
 >5. [JOSM Plug ins] (https://docs.google.com/document/d/1A1tfoP0Eg2FQRL_RgEf8ABOkiFobGAivlFkK87VIVkQ/edit)
->6. [USing the GPS] (https://docs.google.com/document/d/10668sDvcJe1Tdi4ZKpF1mRn7EELYkNfOvNnnpOoVL-g/edit)
+>6. [Using the GPS] (https://docs.google.com/document/d/10668sDvcJe1Tdi4ZKpF1mRn7EELYkNfOvNnnpOoVL-g/edit)
 >7. [GPS: extrex20] (https://docs.google.com/document/d/16F7ZGAjryutA5TBPLulhTASFBiXX19ZZ-40EuUcddEw/edit) 
 >8. [Walking Papers] (https://docs.google.com/document/d/17q5EORAEFVZskhg4kd61om84dr6JR1r-fSh-OCm4wgk/edit)
 >9. [Editing with JOSM] (https://docs.google.com/document/d/1F_3ATpgAjZww9wkSoR5VP6DiuE_1dNz67m7L3-mF_Rw/edit)
@@ -20,11 +20,11 @@
 >[Intermediate Guide Preface] (https://docs.google.com/document/d/1mKuSWPsydKqmlE4cjVX1LEHHDntHgC3PCw_mTMxIMho/edit)
 ##Intermediate
 >1. [Editing in Detail] (https://docs.google.com/document/d/1BnvIEX9fUn3HegkG8Sf9Dc9Hg9rYzYqDxfhAXSfPX8s/edit)
->2. [Conflict Resolution] (https://docs.google.com/document/d/1khaW1pFEzaQ338NQlMEeGXP3531XjayAxdLvyhpkU_w/edit)
+>2. [Conflict Resolution] (https://docs.google.com/document/d/1EuTOjMzTgFEWAH2_l6vHqjnXoi2k8Ba60ywoh8kg2zg/edit)
 >3. [Using Orbview Imagery in JOSM]
->4. [Quality Assurance] (https://docs.google.com/document/d/1EuTOjMzTgFEWAH2_l6vHqjnXoi2k8Ba60ywoh8kg2zg/edit)
+>4. [Quality Assurance] (https://docs.google.com/document/d/1SsXKyVqm-D4uKGsAjy9RdIBDliZtMaSJOSBgqSjnJMM/edit)
 >5. [Editing the Wiki] (https://docs.google.com/document/d/1G2LrM0ASKh7X175Hi16srnOBtofmsZwlj5x7EJTvi1g/edit)
->6. [Creating Custom Presets] (https://docs.google.com/document/d/1SsXKyVqm-D4uKGsAjy9RdIBDliZtMaSJOSBgqSjnJMM/edit)
+>6. [Creating Custom Presets] (https://docs.google.com/document/d/1khaW1pFEzaQ338NQlMEeGXP3531XjayAxdLvyhpkU_w/edit)
 >7. [Private Data Store] (https://docs.google.com/document/d/1iLJK7kArj5OVmL-OBqWHFHBFE58MFVZ5sj46OmgAe74/edit)
 
 >[Advanced Guide Preface] (https://docs.google.com/a/hotosm.org/document/d/1Mck1Jp9Vr10oJA9asIwfJ2qZMFc2ZPY435Pdjh0N9A4/edit)
