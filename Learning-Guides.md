@@ -17,21 +17,29 @@
 >11. [Moving Forward] (https://docs.google.com/document/d/11nG99F4ukGj9fjnfyhDvFfB9RPYkusjBiHCNjTNzRR0/edit)
 
 
-
-##Intermediate
 >[Intermediate Guide Preface] (https://docs.google.com/document/d/1mKuSWPsydKqmlE4cjVX1LEHHDntHgC3PCw_mTMxIMho/edit)
+##Intermediate
 >1. [Editing in Detail] (https://docs.google.com/document/d/1BnvIEX9fUn3HegkG8Sf9Dc9Hg9rYzYqDxfhAXSfPX8s/edit)
 >2. [Conflict Resolution] (https://docs.google.com/document/d/1khaW1pFEzaQ338NQlMEeGXP3531XjayAxdLvyhpkU_w/edit)
->3. [Using Orbview Imagery in JOSM] ()
+>3. [Using Orbview Imagery in JOSM]
 >4. [Quality Assurance] (https://docs.google.com/document/d/1EuTOjMzTgFEWAH2_l6vHqjnXoi2k8Ba60ywoh8kg2zg/edit)
 >5. [Editing the Wiki] (https://docs.google.com/document/d/1G2LrM0ASKh7X175Hi16srnOBtofmsZwlj5x7EJTvi1g/edit)
 >6. [Creating Custom Presets] (https://docs.google.com/document/d/1SsXKyVqm-D4uKGsAjy9RdIBDliZtMaSJOSBgqSjnJMM/edit)
 >7. [Private Data Store] (https://docs.google.com/document/d/1iLJK7kArj5OVmL-OBqWHFHBFE58MFVZ5sj46OmgAe74/edit)
 
+>[Advanced Guide Preface] (https://docs.google.com/a/hotosm.org/document/d/1Mck1Jp9Vr10oJA9asIwfJ2qZMFc2ZPY435Pdjh0N9A4/edit)
 ##Advanced
->1. [PostGIS Configuration] 
->2. [WMS Service Configuration] 
->2. [Cartography with TileMill]
->2. [Putting Maps on a Website] 
->2. [Github Sharing] 
->2. [Private Data Storage Configuration] 
+>1. [PostGIS Configuration] (https://docs.google.com/document/d/15eMNKZlOxxiXaHtsMjVHzridjXVgQxWkvqUlwzhveS4/edit)
+>2. [Cartography with TileMill] (https://docs.google.com/document/d/1EJ1H6bHtoCHjsDhxh38HoxUtRDP0nmPWIwMTIQLL4c8/edit)
+>3. [Putting Maps on a Website] (https://docs.google.com/document/d/1o1SnIvkHpWbcLTH5PTKQ2vziTJlIGQB7iVe2K04cBYA/edit)
+>4. [Github Sharing] (https://docs.google.com/document/d/1pbj2T7AlGrCxjDkGtCGmVHVezWbfweqlNXoXbGFHVKE/edit)
+>5. [WMS Service Configuration] (https://docs.google.com/document/d/1rrofbdKt4haHsL4pkvMT55zvbInfMrjSDekHASquFPY/edit)
+>6. [Private Data Storage Configuration] (https://docs.google.com/document/d/1smr24okk1z8oOXqK_-wGyaMr44MLj5_zqCstk1D22Y0/edit)
+>7. [Projections and File Types] (https://docs.google.com/document/d/1uvW2wXsYwkqodZSpQdpHkJsnCVNSXqjTzwHM-1xQ6ZI/edit)
+>8. [SQLite Database]
+>9. [Virtual Machine Setup] (https://docs.google.com/document/d/1z-GagSFxpdsIUYXybl-h95u8RNsl-85PZynLTxbVmww/edit)
+
+##Additional Fun
+> [Mapping Partay!] (https://docs.google.com/a/hotosm.org/document/d/1XeyVve6tZE_-IIe1jgtXMjNRWLRPUf5yPaX8_P1gFOQ/edit)
+> [OSM Resources] (https://github.com/hotosm/hot-indo/blob/master/OSMResources.md)
+
