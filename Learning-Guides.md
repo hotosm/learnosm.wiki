@@ -36,7 +36,7 @@
 >5. [WMS Service Configuration] (https://docs.google.com/document/d/1pbj2T7AlGrCxjDkGtCGmVHVezWbfweqlNXoXbGFHVKE/edit)
 >6. [Private Data Storage Configuration] (https://docs.google.com/document/d/1uvW2wXsYwkqodZSpQdpHkJsnCVNSXqjTzwHM-1xQ6ZI/edit)
 >7. [Projections and File Types] (https://docs.google.com/document/d/1o1SnIvkHpWbcLTH5PTKQ2vziTJlIGQB7iVe2K04cBYA/edit)
->8. [SQLite Database]
+>8. [SQLite Databases]
 (https://docs.google.com/document/d/1Y2mKQoJLAcWfrHFXCZXGtkwzuRDdK90IJaYryltVsck/edit)
 >9. [Virtual Machine Setup] (https://docs.google.com/document/d/1z-GagSFxpdsIUYXybl-h95u8RNsl-85PZynLTxbVmww/edit)
 
