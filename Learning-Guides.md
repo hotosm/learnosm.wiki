@@ -43,3 +43,13 @@
 ##Additional Fun
 * [Mapping Partay!] (https://docs.google.com/a/hotosm.org/document/d/1XeyVve6tZE_-IIe1jgtXMjNRWLRPUf5yPaX8_P1gFOQ/edit)
 * [OSM Resources] (https://github.com/hotosm/hot-indo/blob/master/OSMResources.md)
+
+##QGIS
+>1. [The Basics of QGIS] (https://docs.google.com/document/d/1BcOmy8PH-9pQOs3ka5mK_-XUMwfgSDId5GRWvsJ9hqA/edit)
+>2. [Managing Your Data] (https://docs.google.com/document/d/1MGrZZEYr8xYtveeo0hER3HbjfqmQhAONtDSRmWCtKPM/edit)
+>3. [Adding Labels to Maps] (https://docs.google.com/document/d/1ogo958kIG7Hp4mrrrsJRgeNS4m0or9t05rI5FK4nDK8/edit)
+>4. [Adding Style to Maps] (https://docs.google.com/document/d/1kHqcFl8uyNhC10cfJ6_aVXOzRH_no7RzVHhvcCU8UpY/edit)
+>5. [Printing Maps] (https://docs.google.com/document/d/1StZ3d_UEABRs-QXDLFmc3yfZSoyOoAJF0_WsbCdzjwM/edit)
+>6. [Attaching Photos to Maps] (https://docs.google.com/document/d/1jJQTSnovZbgEGS31-VAtSEJb5RleK_kjpCk1UAfPTjE/edit)
+>7. [Useful Plugins] (https://docs.google.com/document/d/17hxgtuMGEw7lvT3CXZdgErHleDzLWz9ObqImE82YsX4/edit)
+<br/> More information can be found at http://manual.linfiniti.com/en/index.html.
