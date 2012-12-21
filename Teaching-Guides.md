@@ -4,8 +4,12 @@ BEGINNER
 >* [Beginner Agenda] (https://docs.google.com/document/d/1awItV0STAgr18JJjel0vQd-MMDjsGPdIXZvxEKg8S_Q/edit)
 >* [Beginner Package] (https://docs.google.com/a/hotosm.org/document/d/1XOdfix40hLswr4028OpOTCytrsgr-qKaDRWfc1Bc6lk/edit)-- may be useful to include links to all of the software.  
 
-> ##Slides
-
+> ##Slides (needs review)
+>1. [Introduction to OSM] (https://docs.google.com/a/hotosm.org/presentation/d/1sn7UCiLIv7sRgaWXWBk70i8XlbQkBFtCjFNc5QZdj04/edit#slide=id.g23023050_0_161)
+>2. [GPS and Location] (https://docs.google.com/a/hotosm.org/presentation/d/1TmF9Ho3Y-R_48K1SrEUaVYc4zZOQdY5ik1omvRK6rHk/edit#slide=id.gf012d0b_0_57)
+>3. [Walking Papers] (https://docs.google.com/a/hotosm.org/presentation/d/1Mt2_g13fGm_hQbGTYXOh-k0QQ42lTAj0Ux_fNNa0Ogk/edit#slide=id.gf00a11b_0_73)
+>4. [JOSM] (where is this?)
+>5. [Fixing Imagery Offset] (https://docs.google.com/presentation/d/1M0LcHOZbGjA96Im0zVhh7eBFCjToDpHectOrtnr1sNc/edit)-- Indo version might be more updated (note to Katrina)
 
 > ##Handouts
 >* [Mapping Process] (https://docs.google.com/a/hotosm.org/document/d/1bq4mK2vexwGSUwV0pFbRuR8KGuuMWObE93rotJdrSuA/edit)
@@ -27,14 +31,27 @@ INTERMEDIATE
 >* [Intermediate Extended Agenda] (https://docs.google.com/document/d/1kjsnUISH7nvzh8LWQmng0wIk3-ds-0MOwOpmqErAjK8/edit)
 
 > ##Slides
+>1. [Editing in Detail] (https://docs.google.com/a/hotosm.org/presentation/d/1NGbc43_LyXJqhSuHYD9BQJkMfn_2G0Z8tr5vAOT0Mms/edit)-- needs some formating
+>2. [Quality Assurance] (https://docs.google.com/presentation/d/1mRBPYZjv6ws-GHp5DlsCeF5U7v8fGa-YYulL4MFWUQ8/edit)
+>3. [Editing the Wiki] (https://docs.google.com/presentation/d/1azOvNwZoG0ywo08KycqXIGHRZKbwuVifn0fuYn_5AYg/edit)
+>4. [Custom Presets] (https://docs.google.com/presentation/d/1TFP9w9KxqLD0Y2TKsOJpSg6BiX1tfthLkbHC_PpRtD0/edit)
+>5. [Private Data Store] (https://docs.google.com/presentation/d/1Lnpi3HercAYwEbS8IH8smMPnStg3-h7P0wr5cVkgyCI/edit)
+>6. [Orbview Imagery?]
 
 > ##Handouts
 
 > ##Activities
+>* [Tools Menu Sample (.osm)] (https://docs.google.com/open?id=0B5RDW80NUrJnMWFBeDhGbU8wQms)
+>* [Utils2Plugin Sample (.osm)] (https://docs.google.com/open?id=0B5RDW80NUrJncXdoeXZ2eHhGcFU)
+>* [Quality Assurance Game](https://docs.google.com/a/hotosm.org/presentation/d/1XuCp48MHfX18WOCVBkum0DhtyC3i23ERwtyL3Nd_qY8/edit#slide=id.p18)
+>* [Preset Puzzle](https://docs.google.com/a/hotosm.org/document/d/1beoFUj_7TOpoWBuaa7mz_g1ID7Oeis4MvmKW2H4XCP0/edit)
+>* [Preset Fill in the Blank](https://docs.google.com/a/hotosm.org/document/d/1OLa3l-kihsxxOqJihVkA2ij9kA7i_T5v4DAv8uyrCs8/edit)
+>* [Private or Not?] (https://docs.google.com/a/hotosm.org/document/d/1zIbIPE9acraGScJesOfyjPqghO84OUKpvfnSwdmb27I/edit)
 
-> ##Quizzes
->* [Intermediate Quiz 1]
+> ##Quizzes (needs answers)
+>* [Intermediate Quiz 1](https://docs.google.com/document/d/1NUMLR6t_k_ZKXLWxrvc3YiBH7Eqc96MHA7o5V3Piq68/edit)
 >* [Intermediate Quiz 2](https://docs.google.com/a/hotosm.org/document/d/1d2Q549j-vHztYFyf1q6yM0y6zfukXsolwAmCl5M1z3E/edit)
+>* [Final Countdown... I mean test](https://docs.google.com/a/hotosm.org/document/d/1V1r9itbAXmw61d9SGMpt6CiRrBny8y65t3S5TfB7bNQ/edit)
 
 ADVANCED
 ---------
@@ -42,9 +59,29 @@ ADVANCED
 >* [Advanced Agenda] ()
 
 > ##Slides
+> 1. [PostGIS Configuration](https://docs.google.com/presentation/d/1A7akFGH38MgEkwwpgWEhf0ytbvPzL_oVrh3gsefYAnI/edit)
+> 2. [TileMill Basics] (https://docs.google.com/presentation/d/13YDKoHBruHhC74ITmUbEh0p2gLvU4bkoxRlFkymLr-A/edit)
+> 3. [TileMill Details] (https://docs.google.com/a/hotosm.org/presentation/d/1dj0axOstGOYPN35fmi6qhc2I3IhUtlbznevB68wHxxM/edit#slide=id.g47955298_0_7)-- unfinished
+> 4. [Mapbox] (https://docs.google.com/presentation/d/1mDEJadqN8ne4xfP3BmKC0JV-BTNtePwBz1javMseNu0/edit)
+> 5. [Github Sharing] (https://docs.google.com/a/hotosm.org/presentation/d/1HA5Jz03lWJ_AngKCEk3N23M770JhvFTCXcl300CU57Y/edit#slide=id.g59c3a046_0_52)
+> 6. [WMS Services] (https://docs.google.com/presentation/d/1BEK1vI0Lz7mww8YGLJzOeAZffJiXTHKOXmLit-yULGE/edit)
+> 7. [Private Data Store Config](https://docs.google.com/presentation/d/1-M18af4kNKhw_DtBVrcCO6LOMpaEzJVbT49VZ6DbfJA/edit)
+> 8. [Projections and File Types] (https://docs.google.com/presentation/d/1bT1SgZK0mh9l8fL1XWBuAMbS4IW2BqJj8-S49EazUrM/edit)
+> 9. [SQLite Databases] (https://docs.google.com/presentation/d/1oW6d3_rrYoX-vIsW-ry_STF-k3kAI98uc7cIBUKA0dg/edit)
+> 10. [Virtual Machine Setup] (https://docs.google.com/presentation/d/1BwApHHD06vs4hbF-RJ5foufiJoryFlReTIKwn5Fo2Gs/edit)
 
 > ##Handouts/Additional Guides
+>* [Basic CartoCSS Guide]
+>* [Full CartoCSS Guide]
+>* [Teaser and Legend Guide]
+>* [Github and TileMill & Custom Presets]
 
 > ##Activities
+>* [Cartography Basics and TileMill Competition]
+>* [CartoCSS Matching Game]
 
 > ##Quizzes
+>* [Advanced Quiz 1: Databases]
+>* [Advanced Quiz 2: TileMill and Mapbox]
+>* [Advanced Quiz 3: WMS Service, Github, Private Data Store Config]
+>* [Advanced Test]
