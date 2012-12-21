@@ -1,6 +1,7 @@
 ##Beginner
 * [Beginning Training Guide] (https://docs.google.com/document/d/1WCTonbvQC6YHCHZyYduRfR94i7Gp_ISFpivxuNMLO68/edit)
 * [Beginner Agenda] (https://docs.google.com/document/d/1awItV0STAgr18JJjel0vQd-MMDjsGPdIXZvxEKg8S_Q/edit)
+* [Beginner Package] (https://docs.google.com/a/hotosm.org/document/d/1XOdfix40hLswr4028OpOTCytrsgr-qKaDRWfc1Bc6lk/edit)-- may be useful to include links to all of the software.  
 
 
 ##Intermediate
