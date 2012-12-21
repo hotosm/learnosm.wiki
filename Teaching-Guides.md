@@ -8,7 +8,7 @@ BEGINNER
 >1. [Introduction to OSM] (https://docs.google.com/a/hotosm.org/presentation/d/1sn7UCiLIv7sRgaWXWBk70i8XlbQkBFtCjFNc5QZdj04/edit#slide=id.g23023050_0_161)
 >2. [GPS and Location] (https://docs.google.com/a/hotosm.org/presentation/d/1TmF9Ho3Y-R_48K1SrEUaVYc4zZOQdY5ik1omvRK6rHk/edit#slide=id.gf012d0b_0_57)
 >3. [Walking Papers] (https://docs.google.com/a/hotosm.org/presentation/d/1Mt2_g13fGm_hQbGTYXOh-k0QQ42lTAj0Ux_fNNa0Ogk/edit#slide=id.gf00a11b_0_73)
->4. [JOSM] (where is this?)
+>4. [JOSM]-- where is this?
 >5. [Fixing Imagery Offset] (https://docs.google.com/presentation/d/1M0LcHOZbGjA96Im0zVhh7eBFCjToDpHectOrtnr1sNc/edit)-- Indo version might be more updated (note to Katrina)
 
 > ##Handouts
@@ -60,7 +60,7 @@ ADVANCED
 
 > ##Slides
 > 1. [PostGIS Configuration](https://docs.google.com/presentation/d/1A7akFGH38MgEkwwpgWEhf0ytbvPzL_oVrh3gsefYAnI/edit)
-> 2. [TileMill Basics] (https://docs.google.com/presentation/d/13YDKoHBruHhC74ITmUbEh0p2gLvU4bkoxRlFkymLr-A/edit)
+> 2. [TileMill Basics] (https://docs.google.com/presentation/d/13YDKoHBruHhC74ITmUbEh0p2gLvU4bkoxRlFkymLr-A/edit)--almost done
 > 3. [TileMill Details] (https://docs.google.com/a/hotosm.org/presentation/d/1dj0axOstGOYPN35fmi6qhc2I3IhUtlbznevB68wHxxM/edit#slide=id.g47955298_0_7)-- unfinished
 > 4. [Mapbox] (https://docs.google.com/presentation/d/1mDEJadqN8ne4xfP3BmKC0JV-BTNtePwBz1javMseNu0/edit)
 > 5. [Github Sharing] (https://docs.google.com/a/hotosm.org/presentation/d/1HA5Jz03lWJ_AngKCEk3N23M770JhvFTCXcl300CU57Y/edit#slide=id.g59c3a046_0_52)
