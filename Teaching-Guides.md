@@ -43,6 +43,7 @@ INTERMEDIATE
 > ##Activities
 >* [Tools Menu Sample (.osm)] (https://docs.google.com/open?id=0B5RDW80NUrJnMWFBeDhGbU8wQms)
 >* [Utils2Plugin Sample (.osm)] (https://docs.google.com/open?id=0B5RDW80NUrJncXdoeXZ2eHhGcFU)
+>* [Sample Presets (.xml)] (https://docs.google.com/file/d/0B5RDW80NUrJnejVQQ0FOVWxsM2c/edit)
 >* [Quality Assurance Game](https://docs.google.com/a/hotosm.org/presentation/d/1XuCp48MHfX18WOCVBkum0DhtyC3i23ERwtyL3Nd_qY8/edit#slide=id.p18)
 >* [Preset Puzzle](https://docs.google.com/a/hotosm.org/document/d/1beoFUj_7TOpoWBuaa7mz_g1ID7Oeis4MvmKW2H4XCP0/edit)
 >* [Preset Fill in the Blank](https://docs.google.com/a/hotosm.org/document/d/1OLa3l-kihsxxOqJihVkA2ij9kA7i_T5v4DAv8uyrCs8/edit)
