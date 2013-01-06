@@ -53,3 +53,4 @@
 >6. [Attaching Photos to Maps] (https://docs.google.com/document/d/1jJQTSnovZbgEGS31-VAtSEJb5RleK_kjpCk1UAfPTjE/edit)
 >7. [Useful Plugins] (https://docs.google.com/document/d/17hxgtuMGEw7lvT3CXZdgErHleDzLWz9ObqImE82YsX4/edit)
 <br/> More information can be found at http://manual.linfiniti.com/en/index.html.
+>8. [Inasafe] Need to introduce Inasafe and link it to the main website.
