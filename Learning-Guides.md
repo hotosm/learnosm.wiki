@@ -21,7 +21,7 @@
 ##Intermediate
 >1. [Editing in Detail] (https://docs.google.com/document/d/1BnvIEX9fUn3HegkG8Sf9Dc9Hg9rYzYqDxfhAXSfPX8s/edit)
 >2. [Conflict Resolution] (https://docs.google.com/document/d/1EuTOjMzTgFEWAH2_l6vHqjnXoi2k8Ba60ywoh8kg2zg/edit)
->3. [Using Orbview Imagery in JOSM]
+>3. [Using Orbview Imagery in JOSM] (https://docs.google.com/a/hotosm.org/document/d/1MB8h-5oyvygEHl213OzkMWN-HpV83b4bb0xzzDXffO4/edit)
 >4. [Quality Assurance] (https://docs.google.com/document/d/1SsXKyVqm-D4uKGsAjy9RdIBDliZtMaSJOSBgqSjnJMM/edit)
 >5. [Editing the Wiki] (https://docs.google.com/document/d/1G2LrM0ASKh7X175Hi16srnOBtofmsZwlj5x7EJTvi1g/edit)
 >6. [Creating Custom Presets] (https://docs.google.com/document/d/1khaW1pFEzaQ338NQlMEeGXP3531XjayAxdLvyhpkU_w/edit)
