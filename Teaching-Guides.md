@@ -8,7 +8,7 @@ BEGINNER
 >1. [Introduction to OSM] (https://docs.google.com/a/hotosm.org/presentation/d/1sn7UCiLIv7sRgaWXWBk70i8XlbQkBFtCjFNc5QZdj04/edit#slide=id.g23023050_0_161)
 >2. [GPS and Location] (https://docs.google.com/a/hotosm.org/presentation/d/1TmF9Ho3Y-R_48K1SrEUaVYc4zZOQdY5ik1omvRK6rHk/edit#slide=id.gf012d0b_0_57)
 >3. [Walking Papers] (https://docs.google.com/a/hotosm.org/presentation/d/1Mt2_g13fGm_hQbGTYXOh-k0QQ42lTAj0Ux_fNNa0Ogk/edit#slide=id.gf00a11b_0_73)
->4. [JOSM]-- where is this?
+>4. [JOSM]-- There is no JOSM slideshow because we want this section to be interactive.  Maybe in the future there could be a video. 
 >5. [Fixing Imagery Offset] (https://docs.google.com/presentation/d/1M0LcHOZbGjA96Im0zVhh7eBFCjToDpHectOrtnr1sNc/edit)-- Indo version might be more updated (note to Katrina)
 
 > ##Handouts
@@ -22,7 +22,10 @@ BEGINNER
 
 > ##Quizzes (answers need to be added)
 >* [Beginning Quiz 1] (https://docs.google.com/a/hotosm.org/document/d/1kx5gw1Yii3YRQ7J3xuitDsko1w6sen9xN7mhLIOLCtY/edit)
+>* [Beginning Quiz 1 Answers] (https://docs.google.com/document/d/1dQ95QKYlSpvOPiLC80TfPg1uGDZ1MwAeqK607lnGVAI/edit)
 >* [Beginning Quiz 2] (https://docs.google.com/document/d/1-04x7h4WeezC3lkEj5HNfDxA7-14OGM1y9z8MTm2sxI/edit)
+>* [Beginning Quiz 2 Answers] (https://docs.google.com/a/hotosm.org/document/d/1jBABbAJC9KWM3_ErOqo0tMk2WV2WK8D31-kMSPSGUuA/edit)
+
 
 INTERMEDIATE
 --------------
