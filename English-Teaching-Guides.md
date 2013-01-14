@@ -2,14 +2,14 @@ BEGINNER
 --------
 >* [Beginning Training Guide] (https://docs.google.com/document/d/1WCTonbvQC6YHCHZyYduRfR94i7Gp_ISFpivxuNMLO68/edit)
 >* [Beginner Agenda] (https://docs.google.com/document/d/1awItV0STAgr18JJjel0vQd-MMDjsGPdIXZvxEKg8S_Q/edit)
->* [Beginner Package] (https://docs.google.com/a/hotosm.org/document/d/1XOdfix40hLswr4028OpOTCytrsgr-qKaDRWfc1Bc6lk/edit)-- may be useful to include links to all of the software.  
+>* [Beginner Package] (https://docs.google.com/a/hotosm.org/document/d/1XOdfix40hLswr4028OpOTCytrsgr-qKaDRWfc1Bc6lk/edit)-- Links to Software 
 
 > ##Slides (needs review)
 >1. [Introduction to OSM] (https://docs.google.com/a/hotosm.org/presentation/d/1sn7UCiLIv7sRgaWXWBk70i8XlbQkBFtCjFNc5QZdj04/edit#slide=id.g23023050_0_161)
 >2. [GPS and Location] (https://docs.google.com/a/hotosm.org/presentation/d/1TmF9Ho3Y-R_48K1SrEUaVYc4zZOQdY5ik1omvRK6rHk/edit#slide=id.gf012d0b_0_57)
 >3. [Walking Papers] (https://docs.google.com/a/hotosm.org/presentation/d/1Mt2_g13fGm_hQbGTYXOh-k0QQ42lTAj0Ux_fNNa0Ogk/edit#slide=id.gf00a11b_0_73)
 >4. [JOSM]-- There is no JOSM slideshow because we want this section to be interactive.  Maybe in the future there could be a video. 
->5. [Fixing Imagery Offset] (https://docs.google.com/presentation/d/1M0LcHOZbGjA96Im0zVhh7eBFCjToDpHectOrtnr1sNc/edit)-- Indo version might be more updated (note to Katrina)
+>5. [Fixing Imagery Offset] (https://docs.google.com/presentation/d/1M0LcHOZbGjA96Im0zVhh7eBFCjToDpHectOrtnr1sNc/edit)
 
 > ##Handouts
 >* [Mapping Process] (https://docs.google.com/a/hotosm.org/document/d/1bq4mK2vexwGSUwV0pFbRuR8KGuuMWObE93rotJdrSuA/edit)
@@ -32,6 +32,7 @@ INTERMEDIATE
 >* [Intermediate Training Guide] (https://docs.google.com/document/d/1PxWbF7L8WWezGl1mPogc_OmgEtEjyPBQa7N_CYm5x78/edit)
 >* [Intermediate Agenda] (https://docs.google.com/document/d/1Y-mIzIlOQOcx0euICnMU7YbODSuht2zzo-2zci1e2n8/edit)
 >* [Intermediate Extended Agenda] (https://docs.google.com/document/d/1kjsnUISH7nvzh8LWQmng0wIk3-ds-0MOwOpmqErAjK8/edit)
+>*[Trainer Pep Talk (Lessons Learned)](https://docs.google.com/a/hotosm.org/document/d/1axcA2R9EjU5BjxU7FVo3BIWA_VOxeDzhcqF1ePZ8KQ0/edit)
 
 > ##Slides
 >1. [Editing in Detail] (https://docs.google.com/a/hotosm.org/presentation/d/1NGbc43_LyXJqhSuHYD9BQJkMfn_2G0Z8tr5vAOT0Mms/edit)-- needs some formating
