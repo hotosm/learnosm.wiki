@@ -1,6 +1,4 @@
-@todo, [see Issue #9](https://github.com/hotosm/learnosm/issues/9)
 ##[Learn OSM Homepage] (https://docs.google.com/document/d/1RfU5YhGj96LMcZliGa-mWu-xHSg1vOBQ8xSeAjZseQQ/edit)
-
 
 >[Beginner Guide Preface] (https://docs.google.com/a/hotosm.org/document/d/1ThW5uU4f_vwGA6NY4rL4os0fahKT-JP-ucS6pe9D7aM/edit)
 ##Beginner
