@@ -40,7 +40,6 @@ INTERMEDIATE
 >3. [Editing the Wiki] (https://docs.google.com/presentation/d/1azOvNwZoG0ywo08KycqXIGHRZKbwuVifn0fuYn_5AYg/edit)
 >4. [Custom Presets] (https://docs.google.com/presentation/d/1TFP9w9KxqLD0Y2TKsOJpSg6BiX1tfthLkbHC_PpRtD0/edit)
 >5. [Private Data Store] (https://docs.google.com/presentation/d/1Lnpi3HercAYwEbS8IH8smMPnStg3-h7P0wr5cVkgyCI/edit)
->6. [Orbview Imagery?]
 
 > ##Handouts
 
@@ -80,12 +79,12 @@ ADVANCED
 
 > ##Handouts/Additional Guides
 >* [Basic CartoCSS Guide](https://docs.google.com/a/hotosm.org/document/d/11CadbmDBlyf0Tb4PfBGLIhDdfpoj3QIYRJcUc7xoSrQ/edit)
->* [Full CartoCSS Guide](https://docs.google.com/document/d/1ABgYBLieB2PCzXvJCGQO7ypOhg13eP7qWuWlyULD9tI/edit)-- might need some help from good ole DS/MB
+>* [Full CartoCSS Guide](https://docs.google.com/document/d/1ABgYBLieB2PCzXvJCGQO7ypOhg13eP7qWuWlyULD9tI/edit)-- might need some help from good ole DS/MB --> this is mainly needed so that it can be translated
 >* [Teaser and Legend Guide](https://docs.google.com/document/d/1_EkaiE8U3C7qYDNO15OaRHcytUf5WIDAYbhoUde6cJ4/edit)
 >* [Github and TileMill & Custom Presets](https://docs.google.com/document/d/1_W1GphAc7qIeXhrpRrq9hVGmuKZ-kE_b1rnrWsMAmY4/edit)
 
 > ##Activities
->* [Cartography Basics and TileMill Competition]
+>* [Cartography Basics and TileMill Competition] (https://docs.google.com/a/hotosm.org/document/d/1-oKuFSZLuI2EqzYLcIiKg3Af1ZB7_Z0k0FATqgpm2W8/edit)
 >* [CartoCSS Matching Game](https://docs.google.com/a/hotosm.org/document/d/1REYkhxF4Wd985RkP0FPSfenOxms23Y1_wIE6uEw8lWk/edit)
 
 > ##Quizzes
