@@ -32,7 +32,9 @@ INTERMEDIATE
 >* [Intermediate Training Guide] (https://docs.google.com/document/d/1PxWbF7L8WWezGl1mPogc_OmgEtEjyPBQa7N_CYm5x78/edit)
 >* [Intermediate Agenda] (https://docs.google.com/document/d/1Y-mIzIlOQOcx0euICnMU7YbODSuht2zzo-2zci1e2n8/edit)
 >* [Intermediate Extended Agenda] (https://docs.google.com/document/d/1kjsnUISH7nvzh8LWQmng0wIk3-ds-0MOwOpmqErAjK8/edit)
->*[Trainer Pep Talk (Lessons Learned)](https://docs.google.com/a/hotosm.org/document/d/1axcA2R9EjU5BjxU7FVo3BIWA_VOxeDzhcqF1ePZ8KQ0/edit)
+>*[Trainer Pep Talk](https://docs.google.com/a/hotosm.org/document/d/1axcA2R9EjU5BjxU7FVo3BIWA_VOxeDzhcqF1ePZ8KQ0/edit)
+>* [Editor and OSM Community Managing]
+(https://docs.google.com/a/hotosm.org/document/d/1_XpF5ajyUb1kTPvWA51JIU8aQkARlPTI8wg-APVqZmk/edit)
 
 > ##Slides
 >1. [Editing in Detail] (https://docs.google.com/a/hotosm.org/presentation/d/1NGbc43_LyXJqhSuHYD9BQJkMfn_2G0Z8tr5vAOT0Mms/edit)-- needs some formating
