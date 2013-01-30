@@ -1,3 +1,9 @@
+### Post header 
+
+See [README.md](https://github.com/hotosm/learnosm/blob/gh-pages/README.md)
+
+### Post content
+
 For consistency, please edit the markdown post according to the rules below.
 
     chapter name
