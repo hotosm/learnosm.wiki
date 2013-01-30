@@ -18,4 +18,4 @@ This will produce 1) YOURFILE.html and 2) all the pictures (although renamed)
 
 - Run pandoc in commandline `pandoc -f html -t markdown YOURFILE.html -o YOURFILE.md` This will produce a markdown file in the same directory.
 
-- Clean up according to the [MD post guidelines]()
+- Clean up according to the [MD post guidelines](https://github.com/hotosm/learnosm/wiki/Markdown-post-guidelines)
