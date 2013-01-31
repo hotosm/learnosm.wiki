@@ -1,7 +1,7 @@
-- Google doc --> Download as --> .html zipped
+Follow three steps! (with a little patience, of course :)
 
-In your download folder you will find 1) YOURFILE.html and 2) all the pictures packaged in an `images` folder
+1. **Google doc --> Download as --> .html zipped**. In your download folder you will find 1) YOURFILE.html and 2) all the pictures packaged in an `images` folder
 
-- Run pandoc in commandline `pandoc -f html -t markdown YOURFILE.html -o YOURFILE.md` This will produce a markdown file in the same directory.
+2. **Run pandoc in commandline `pandoc -f html -t markdown YOURFILE.html -o YOURFILE.md`** This will produce a markdown file in the same directory.
 
-- Clean up according to the [MD post guidelines](https://github.com/hotosm/learnosm/wiki/Markdown-post-guidelines)
+3. **Clean up** according to the [MD post guidelines](https://github.com/hotosm/learnosm/wiki/Markdown-post-guidelines)
