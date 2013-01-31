@@ -6,13 +6,15 @@ for example: `start_josm_image06_en.png`
 
 The width of the images should not be over 520px. While there is no obvious advantage to have all images in `.png` format, it does make batch changes easier when doing batch processing. Most screenshots are by default in `.png`. The takeaway: Use `.png` whenever possible.
 
+If you are not familiar working with command line tools, feel free to manually tweak the images with the software of your choice. Both PC and Mac should have default image editing software. You can also use an open source image editor such as [Seashore](ge.net/The_Seashore_Project/About.html).
+
 ### 1. How images are linked in the markdown post
 
 This is the format of the link. What goes in the `[]` will show on hover.
 
 `![]({{site.baseurl}}/images/start_josm_image06_en.png)`
 
-### 2. Processing image names, formats and sizes in batch
+### 2. Processing image names, formats and sizes *in batch*
 
 After downloading google docs as webpage (.html), the images will be neatly packaged and numbered as `image00`, `image01`, etc in the `images/` folder that comes with it. A few steps of processing will make it clean for the markdown posts. All process happens in the image directory and are executed in terminal. 
 
@@ -26,9 +28,9 @@ This is a dry run (without actually producing the new files). If you think what 
 
 `for image in dir -d *; do mv $image $(base start_josm_$image .png)_en.png; done`
 
-**The following the operations require [imageMagick](http://www.imagemagick.org/script/index.php), a software suite for manipulating images.** It is most helpful when batch-editing images. All process happens in the image directory and are executed in terminal.
+**The following the operations require [imageMagick](http://www.imagemagick.org/script/index.php), a software suite for manipulating images.** 
 
-If you are not familiar working with command line tools, feel free to manually tweak the images with the software of your choice. Both PC and Mac should have default image editing software. You can also use an open source image editor such as [Seashore](ge.net/The_Seashore_Project/About.html).
+All process happens in the image directory and are executed in terminal.
 
 #### - converting to png
 
