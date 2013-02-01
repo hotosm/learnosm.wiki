@@ -24,7 +24,7 @@ For consistency, please edit the markdown post according to the rules below.
     1. ordered list item 1
     2. ordered list item 2
 
-When there is an image following, please follow the syntax below. For image naming and formatting tips, see [image wiki page]().
+When there is an image following, please follow the syntax below. For image naming and formatting tips, see [image wiki page](https://github.com/hotosm/learnosm/wiki/Images-guidelines-beta).
 
 ##### unordered list (image on a *new* line)
 
