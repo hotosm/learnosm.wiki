@@ -1,8 +1,8 @@
 All images are stored in the [images](https://github.com/hotosm/learnosm/tree/gh-pages/images) folder to which the markdown posts link. For clarity, the images are named following the scheme below:
 
-`chapter_name_image00_language.png` [1]
+`lang_guide_chapter_imageXX.png` [1]
 
-for example: `start_josm_image06_en.png`
+for example: `nl_beg_ch3_image06.png`
 
 The width of the images should not be over 520px. While there is no obvious advantage to have all images in `.png` format, it does make batch changes easier when doing batch processing. Most screenshots are by default in `.png`. The takeaway: Use `.png` whenever possible.
 
@@ -12,7 +12,7 @@ If you are not familiar working with command line tools, feel free to manually t
 
 This is the format of the link. What goes in the `[]` will show on hover.
 
-`![]({{site.baseurl}}/images/start_josm_image06_en.png)`
+`![]({{site.baseurl}}/images/nl_beg_ch3_image06.png)`
 
 ### 2. Processing image names, formats and sizes *in batch*
 
@@ -20,13 +20,13 @@ After downloading google docs as webpage (.html), the images will be neatly pack
 
 #### - adding prefix and suffix 
 
-To conver `imageXX.png` to `start_josm_imageXX.png`, run
+To convert `imageXX.png` to `nl_beg_ch3_imageXX.png`, run
 
-`for image in dir -d *; do echo mv $image $(basename start_josm_$image .png)_en.png; done`
+`for image in dir -d *; do echo mv $image $(basename nl_beg_ch3_$image .png).png; done`
 
 This is a dry run (without actually producing the new files). If you think what you see in terminal looks good, remove `echo` and the script will take effect.
 
-`for image in dir -d *; do mv $image $(base start_josm_$image .png)_en.png; done`
+`for image in dir -d *; do mv $image $(base nl_beg_ch3_$image .png)_en.png; done`
 
 **The following the operations require [imageMagick](http://www.imagemagick.org/script/index.php), a software suite for manipulating images.** 
 
