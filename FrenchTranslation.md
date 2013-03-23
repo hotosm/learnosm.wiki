@@ -1,0 +1,13 @@
+## Conventions
+
+- Always put a space before the signs `? ; : !`
+- Never put a space before the signs `, .`
+
+## Vocabulary
+
+In order to keep all the translations persistent, here are some translations of common OSM specific words. Feel free to suggest others words or better translations.
+
+- email => mail
+- happy mapping => ?
+- mailing list => liste diffusion
+- mapper => mappeur
