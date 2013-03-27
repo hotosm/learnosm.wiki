@@ -11,3 +11,4 @@ In order to keep all the translations persistent, here are some translations of 
 - happy mapping => ?
 - mailing list => liste diffusion
 - mapper => mappeur
+- plugin => greffon
