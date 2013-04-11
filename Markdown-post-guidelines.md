@@ -39,4 +39,4 @@ When there is an image following, please follow the syntax below. For image nami
     2. ordered list item 2
 
 
-If there is a blank line between any listsed items, it will leave a blank line on the page as well. 
+If there is a blank line between any listed items, it will leave a blank line on the page as well. 
