@@ -7,10 +7,13 @@ If you would like to use the editor, choose it as the first option under the Edi
 
 
 ## II. Tools
+You have three options in this editor: marker, line, and area. Click on your method of choice and begin tracing.  
 
-## II. Satellite Imagery
+## II. Satellite Imageryth
+You can change the imagery using the [image] icon on the left.  (coverage details)
 
 ## III. Tagging
+Tagging in iD is very convienent and systematic.  There are icons on the bottom of the screen that allow you to 
 
 ## IV. Saving
 
