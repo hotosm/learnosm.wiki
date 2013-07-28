@@ -1,23 +1,24 @@
 A new online editor, **iD editor**, was launched on OSM in May 2013.  This editor makes it easier to contribute to OSM if they have fast internet.
 
-## I. Interface
+### I. Interface
 
 If you would like to use the editor, choose it as the first option under the Edit tab.  
 [eng_beg_iD_img00]
 
-
-## II. Tools
-You have three options in this editor: marker, line, and area. Click on your method of choice and begin tracing.  
-
-## II. Satellite Imageryth
+### II. Satellite Imagery
 You can change the imagery using the [image] icon on the left.  (coverage details)
 
-## III. Tagging
-Tagging in iD is very convienent and systematic.  There are icons on the bottom of the screen that allow you to 
+### III. Editing You have three options in this editor: marker, line, and area. Click on your method of choice and begin tracing.  
 
-## IV. Saving
+### IV. Tagging
+Tagging in iD is very convenient and systematic.  
 
-## V. iD versus JOSM
+Depending on the tag you are using, there are additional, more detailed icons on the bottom of the screen. 
+
+### IV. Saving
+After your editing session, click "Save".  You will be asked to create a "Commit Message", which is a way to comment on the editing you have done.  For example, you could mention that you "aedded residential buildings using the Bing imagery" or "added the names of untagged roads using street signs".
+
+### V. iD versus JOSM
 iD is good for... 
 * When you are doing simple edits 
 * When you have fast internet to load the imagery and save the edits
