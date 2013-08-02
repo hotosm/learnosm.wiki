@@ -11,6 +11,8 @@ You can change the imagery using the [image] icon on the left.  (coverage detail
 ### III. Editing 
 You have three options in this editor: marker, line, and area. Click on your method of choice and begin tracing.  
 
+If you would like to edit an object, but do not have enough nodes then you can stretch out a section of a line until the nodes appear.  
+
 ### IV. Tagging
 Tagging in iD is very convenient and systematic.  
 
@@ -29,3 +31,7 @@ JOSM is better...
 * If you have to edit a large number of buildings (buildings tool in JOSM is best for that)
 * If you need to change or edit polygons or lines that are already existing (it's hard to add nodes to move them)
 * If you are using a specific tagging scheme
+
+Questions:
+copy and paste
+source
