@@ -1,5 +1,7 @@
 A new online editor, **iD editor**, was launched on OSM in May 2013.  This editor makes it easier to contribute to OSM if they have fast internet.
 
+[http://vimeo.com/mapbox/review/62308979/62982bd577]
+
 ### I. Interface
 
 If you would like to use the editor, choose it as the first option under the Edit tab.  
