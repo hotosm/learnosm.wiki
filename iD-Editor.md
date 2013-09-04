@@ -53,7 +53,6 @@ You can configure the alignment by clicking navigation button [image18]  . Click
 
 ## D. Basic Editing with ID Editor
 
-D. Basic Editing with ID Editor
 Before we start practicing with ID Editor, pan and zoom to a location that you familiar with. You can pan by hold left mouse button and drag to your desire area. 
 
 ### Adding Point
@@ -75,13 +74,13 @@ Before we start practicing with ID Editor, pan and zoom to a location that you f
 1. Click [image]  ,  and you will see that your mouse cursor changed into plus (+) sign. Shapes or polygon is useful to draw area such as field, forest, or building traces. Try to draw a building, then you will see that shape has color inside, and the color is depend on the tags. 
 2. Similar like drawing line, if you click your left mouse button on a point or a line, you will see same additional tools. 
 
-## Saving Your Changes
+## E. Saving Your Changes
 
 1. Click Save buttons to save your changes. Then the left panel will show upload panel like this:
 2. Fill a comment about changes that you did on this area, if you satisfied, click ‘Save’. 
  
 
-## Additional Information and Custom Tags
+## F. Additional Information and Custom Tags
 
 During editing information on attribute panel, you will see some icons o the bottom. You can additional information by clicking these icons:
  	Adding elevation information
@@ -97,7 +96,7 @@ Or, you can add custom tags by clicking [image] then, additional panel will show
 
 Click plus (+) sign to add keys and values that you desired or click trash icon to delete the tags. You can see the list of keys and values here: http://wiki.openstreetmap.org/wiki/Map_Features
 
-## ID versus JOSM
+## G. ID versus JOSM
 iD is good for... 
 * When you are doing simple edits 
 * When you have fast internet to load the imagery and save the edits
