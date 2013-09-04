@@ -68,20 +68,36 @@ Before we start practicing with ID Editor, pan and zoom to a location that you f
 2. Similar with what you’ve been doing when adding point, after you draw a line, feature panels will shows up. Pick an appropriate tag to mark the line.[image24]
 3. You can drag point from the line by clicking your left mouse button on a point and dragging it. You also can move your line position by clicking your left mouse button once on the line, and then you will some additional tools. Click this symbol and start moving your line to the new position by dragging your mouse.
 4. If you click your left mouse button once on a point from the line, you can find additional tools: 
-5. If you click your left mouse button once on a line, you can find additional tools: 
+5. If you click your left mouse button once on a line, you can find additional tools:
 
 
+### Drawing Shapes (Polygon)
+1. Click [image]  ,  and you will see that your mouse cursor changed into plus (+) sign. Shapes or polygon is useful to draw area such as field, forest, or building traces. Try to draw a building, then you will see that shape has color inside, and the color is depend on the tags. 
+2. Similar like drawing line, if you click your left mouse button on a point or a line, you will see same additional tools. 
 
+## Saving Your Changes
 
-### IV. Tagging
-Tagging in iD is very convenient and systematic.  
+1. Click Save buttons to save your changes. Then the left panel will show upload panel like this:
+2. Fill a comment about changes that you did on this area, if you satisfied, click ‘Save’. 
+ 
 
-Depending on the tag you are using, there are additional, more detailed icons on the bottom of the screen. 
+## Additional Information and Custom Tags
 
-### IV. Saving
-After your editing session, click "Save".  You will be asked to create a "Commit Message", which is a way to comment on the editing you have done.  For example, you could mention that you "aedded residential buildings using the Bing imagery" or "added the names of untagged roads using street signs".
+During editing information on attribute panel, you will see some icons o the bottom. You can additional information by clicking these icons:
+ 	Adding elevation information
+ 	Adding notes
+ 	Adding contacts/phone number
+ 	Adding source tag
+ 	Adding website
+ 	Accessibility information
+ 	Adding Wikipedia link
 
-### V. iD versus JOSM
+Or, you can add custom tags by clicking [image] then, additional panel will show up:
+[image]
+
+Click plus (+) sign to add keys and values that you desired or click trash icon to delete the tags. You can see the list of keys and values here: http://wiki.openstreetmap.org/wiki/Map_Features
+
+## ID versus JOSM
 iD is good for... 
 * When you are doing simple edits 
 * When you have fast internet to load the imagery and save the edits
@@ -90,8 +106,5 @@ iD is good for...
 JOSM is better... 
 * If you have to edit a large number of buildings (buildings tool in JOSM is best for that)
 * If you need to change or edit polygons or lines that are already existing (it's hard to add nodes to move them)
-* If you are using a specific tagging scheme
+* If you are using a specific tagging scheme (or custom presets)
 
-Questions:
-copy and paste
-source
