@@ -14,7 +14,6 @@ ID editor is the new web-based OpenStreetMap editor which allow you to add or ch
 [image2]
 
 1. Feature Panel: This panel will show tags from the object on the map. You can add or edit tags from this panel. 
-
 2. Tools: This panel shows basic editing tools: 
  	[image3] Adding point
  	[image4] Drawing line
@@ -22,14 +21,12 @@ ID editor is the new web-based OpenStreetMap editor which allow you to add or ch
  	[image6] Undo
  	[image7] Redo
  	[image8] Save changes
-
 3. Map panel: This panel will show some function to configure your map layer:
  	[image9] Zoom In
  	[image10] Zoom Out 
  	[image11] Go to your location
  	[image12] Configuring background layer
  	[image13] Opening help menu
-
 4. Information panel: This panel will show information for example who are the contributors for the area. 
 
 ## C. Configuring Background Layer 
@@ -61,15 +58,8 @@ Before we start practicing with ID Editor, pan and zoom to a location that you f
 
 ### Adding Point
 
-1. Click [image18] , then you will see that your mouse cursor will change into plus (+) sign. Now, click on a position that you know to mark a location. Let’s say, you know that there is a hospital in your area, click on the hospital building. 
-
-[image19]
-
-2. Now, pay attention that you have added a new point. And, at the same time, your left panel will show some attributes that you can pick to tag your point. Click Hospital to tag your point as a hospital. 
-
-[image20]
-
- 
+1. Click [image18] , then you will see that your mouse cursor will change into plus (+) sign. Now, click on a position that you know to mark a location. Let’s say, you know that there is a hospital in your area, click on the hospital building. [image19]
+2. Now, pay attention that you have added a new point. And, at the same time, your left panel will show some attributes that you can pick to tag your point. Click Hospital to tag your point as a hospital. [image20]
 3. Your point symbol will change automatically based on the tag, and the feature panel will show some forms that you can fill detail information about your point. You can fill hospital name, address, and/or other additional information that related with your point. 
 
 **Note:** Each feature will have different form, it depends on what tag that you choose from the feature panel. 
@@ -77,21 +67,14 @@ Before we start practicing with ID Editor, pan and zoom to a location that you f
 4. If you made a mistake, for example wrong location, you can drag your point into new location by holding left mouse button on your point. Or, if you want to delete your point click left mouse button once on the point and you will see there is a trash symbol like this [image21]  . Click the trash button to delete your point. 
 
 ### Drawing Line
-1. Click [image22], and you will see that your mouse cursor changed into plus (+) sign. Line is useful to trace linear feature such as roads or river. Now, find a road that hasn’t been drawn on the map, try to trace it, click once on a point where the road segment started, then drag your mouse, place the second point following the road, and so on (it is a good idea to place a lot of points for curve roads to make it more detail). Double-click to end your drawing process. Now, watch your left panel. 
-
-[image23]
-
-2. Similar with what you’ve been doing when adding point, after you draw a line, feature panels will shows up. Pick an appropriate tag to mark the line.
-
-[image24]
- 	
+1. Click [image22], and you will see that your mouse cursor changed into plus (+) sign. Line is useful to trace linear feature such as roads or river. Now, find a road that hasn’t been drawn on the map, try to trace it, click once on a point where the road segment started, then drag your mouse, place the second point following the road, and so on (it is a good idea to place a lot of points for curve roads to make it more detail). Double-click to end your drawing process. Now, watch your left panel. [image23]
+2. Similar with what you’ve been doing when adding point, after you draw a line, feature panels will shows up. Pick an appropriate tag to mark the line.[image24]
 3. You can drag point from the line by clicking your left mouse button on a point and dragging it. You also can move your line position by clicking your left mouse button once on the line, and then you will some additional tools. Click this symbol and start moving your line to the new position by dragging your mouse. 
+4.If you click your left mouse button once on a point from the line, you can find additional tools: 
+5.If you click your left mouse button once on a line, you can find additional tools: 
 
 
 
-You have three options in this editor: marker, line, and area. Click on your method of choice and begin tracing.  
-
-If you would like to edit an object, but do not have enough nodes then you can stretch out a section of a line until the nodes appear.  
 
 ### IV. Tagging
 Tagging in iD is very convenient and systematic.  
