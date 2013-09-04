@@ -2,11 +2,11 @@
 ID editor is the new web-based OpenStreetMap editor which allow you to add or change OpenStreetMap data. ID editor has basic editing function that allow you to update OpenStreetMap data with ease and fast using spatial data source such as satellite imagery, GPS, and FieldPapers. 
 
 ## A. Starting ID Editor
-• Before we start, make sure you have Internet connection on your computer. Open your internet browser, and go to OpenStreetMap website [http://www.openstreetmap.org ](http://www.openstreetmap.org )
+• Before we start, **make sure you have Internet connection on your computer**. Open your internet browser, and go to OpenStreetMap website [http://www.openstreetmap.org ](http://www.openstreetmap.org )
 
-• Then, login using your OpenStreetMap account
+• Then, **login** using your OpenStreetMap account
 
-• Pan and zoom to your area that you wanted to edit until Edit Tab is activated. Then click small arrow (next to Edit) and click Edit with ID (in-browser editor).
+• Pan and zoom to your area that you wanted to edit until **Edit** Tab is activated. Then click small arrow (next to Edit) and click **Edit with ID (in-browser editor)**.
 
 [image1]
 
@@ -31,7 +31,7 @@ ID editor is the new web-based OpenStreetMap editor which allow you to add or ch
 
 ## C. Configuring Background Layer 
 
-Before start editing, you can change the background layer. Now, try to click this button [image14] until a panel like shown below is displayed:
+Before start editing, **you can change the background layer**. Now, try to click this button [image14] until a panel like shown below is displayed:
 
 [image15]
  
@@ -53,7 +53,7 @@ You can configure the alignment by clicking navigation button [image18]  . Click
 
 ## D. Basic Editing with ID Editor
 
-Before we start practicing with ID Editor, pan and zoom to a location that you familiar with. You can pan by hold left mouse button and drag to your desire area. 
+Before we start practicing with ID Editor, **pan and zoom to a location that you familiar with**. You can pan by hold left mouse button and drag to your desire area. 
 
 ### Adding Point
 
@@ -67,34 +67,42 @@ Before we start practicing with ID Editor, pan and zoom to a location that you f
 2. Similar with what you’ve been doing when adding point, after you draw a line, feature panels will shows up. Pick an appropriate tag to mark the line.[image24]
 3. You can drag point from the line by clicking your left mouse button on a point and dragging it. You also can move your line position by clicking your left mouse button once on the line, and then you will some additional tools. Click this symbol and start moving your line to the new position by dragging your mouse.
 4. If you click your left mouse button once on a point from the line, you can find additional tools: 
+[image25] Delete point from line
+[image26] Disconnect point from line 
+[image27] Split a line into two line from the point you’ve selected
 5. If you click your left mouse button once on a line, you can find additional tools:
+[image28] Delete line
+[image29] Form a circle from a line (will active if the line is looping)
+[image30] Move line
+[image31] Form a square shape from a line (will active if the line is looping)
+[image32] Reverse line direction
 
 
 ### Drawing Shapes (Polygon)
-1. Click [image]  ,  and you will see that your mouse cursor changed into plus (+) sign. Shapes or polygon is useful to draw area such as field, forest, or building traces. Try to draw a building, then you will see that shape has color inside, and the color is depend on the tags. 
+1. Click [image33]  ,  and you will see that your mouse cursor changed into plus (+) sign. Shapes or polygon is useful to draw area such as field, forest, or building traces. Try to draw a building, then you will see that shape has color inside, and the color is depend on the tags. [image34]
 2. Similar like drawing line, if you click your left mouse button on a point or a line, you will see same additional tools. 
 
 ## E. Saving Your Changes
 
-1. Click Save buttons to save your changes. Then the left panel will show upload panel like this:
+1. Click Save buttons to save your changes. Then the left panel will show upload panel like this: [image35]
 2. Fill a comment about changes that you did on this area, if you satisfied, click ‘Save’. 
  
 
 ## F. Additional Information and Custom Tags
 
 During editing information on attribute panel, you will see some icons o the bottom. You can additional information by clicking these icons:
- 	Adding elevation information
- 	Adding notes
- 	Adding contacts/phone number
- 	Adding source tag
- 	Adding website
- 	Accessibility information
- 	Adding Wikipedia link
+ 	[image36] Adding elevation information
+ 	[image37] Adding notes
+ 	[image38] Adding contacts/phone number
+ 	[image39] Adding source tag
+ 	[image40] Adding website
+ 	[image41] Accessibility information
+ 	[image42] Adding Wikipedia link
 
-Or, you can add custom tags by clicking [image] then, additional panel will show up:
-[image]
+Or, you can add custom tags by clicking [image43] then, additional panel will show up:
+[image44]
 
-Click plus (+) sign to add keys and values that you desired or click trash icon to delete the tags. You can see the list of keys and values here: http://wiki.openstreetmap.org/wiki/Map_Features
+Click plus (+) sign to add keys and values that you desired or click trash icon to delete the tags. You can see the list of keys and values here: [http://wiki.openstreetmap.org/wiki/Map_Features](http://wiki.openstreetmap.org/wiki/Map_Features)
 
 ## G. ID versus JOSM
 iD is good for... 
@@ -106,4 +114,3 @@ JOSM is better...
 * If you have to edit a large number of buildings (buildings tool in JOSM is best for that)
 * If you need to change or edit polygons or lines that are already existing (it's hard to add nodes to move them)
 * If you are using a specific tagging scheme (or custom presets)
-
