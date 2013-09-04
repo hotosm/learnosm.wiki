@@ -1,16 +1,59 @@
-A new online editor, **iD editor**, was launched on OSM in May 2013.  This editor makes it easier to contribute to OSM if they have fast internet.
+### Introduction
+ID editor is the new web-based OpenStreetMap editor which allow you to add or change OpenStreetMap data. ID editor has basic editing function that allow you to update OpenStreetMap data with ease and fast using spatial data source such as satellite imagery, GPS, and FieldPapers. 
 
-[http://vimeo.com/mapbox/review/62308979/62982bd577]
+### A. Starting ID Editor
+• Before we start, make sure you have Internet connection on your computer. Open your internet browser, and go to OpenStreetMap website [http://www.openstreetmap.org ](http://www.openstreetmap.org )
+• Then, login using your OpenStreetMap account
+• Pan and zoom to your area that you wanted to edit until Edit Tab is activated. Then click small arrow (next to Edit) and click Edit with ID (in-browser editor).
 
-### I. Interface
+[image1]
 
-If you would like to use the editor, choose it as the first option under the Edit tab.  
-[eng_beg_iD_img00]
+### B. ID Editor User Interface
+[image2]
 
-### II. Satellite Imagery
-You can change the imagery using the [image] icon on the left.  (coverage details)
+1. Feature Panel: This panel will show tags from the object on the map. You can add or edit tags from this panel. 
+2. Tools: This panel shows basic editing tools: 
+ 	[image3] Adding point
+ 	[image4] Drawing line
+ 	[image5] Drawing shapes (polygon)
+ 	[image6] Undo
+ 	[image7] Redo
+ 	[image8] Save changes
 
-### III. Editing 
+3. Map panel: This panel will show some function to configure your map layer:
+ 	[image9] Zoom In
+ 	[image10] Zoom Out 
+ 	[image11] Go to your location
+ 	[image12] Configuring background layer
+ 	[image13] Opening help menu
+
+4. Information panel: This panel will show information for example who are the contributors for the area. 
+
+### C. Configuring Background Layer 
+
+Before start editing, you can change the background layer. Now, try to click this button [image14] until a panel like shown below is displayed:
+
+[image15]
+ 
+• You can change the **brightness level** by clicking one of these boxes:[image16] There are 3 different brightness level 100%, 50%, and 0%. Try to click all of them to see the difference. 
+• You also can **change the background layer** based on your desired tile provider (the default is Bing Aerial Imagery). You also can use OpenStreetMap layer (mapnik) as the background. 
+• If you have your own tile that you want to use, for example **your FieldPaper that has been uploaded**, click in **Custom** then put your **FieldPaper snapshot URL** (for example: [http://fieldpapers.org/snapshot.php?id=cqhmf2v9#18/37.80593/-122.22715](http://fieldpapers.org/snapshot.php?id=cqhmf2v9#18/37.80593/-122.22715)) 
+
+[image16]
+
+• You also can **display GPS tracks from your local hard drive** on your computer (GPX format). It is very easy; just drag the GPX file into ID editor. 
+• If there is offset with imagery, you can **correct the imagery offset** by clicking Fix Misalignment until there is a panel like this: 
+
+[image17]
+ 
+You can configure the alignment by clicking navigation button [image18]  . Click [image19] to revert to the default offset. 
+
+### D. Basic Editing with ID Editor
+
+
+
+
+
 You have three options in this editor: marker, line, and area. Click on your method of choice and begin tracing.  
 
 If you would like to edit an object, but do not have enough nodes then you can stretch out a section of a line until the nodes appear.  
