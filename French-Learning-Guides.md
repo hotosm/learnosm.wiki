@@ -1,0 +1,1 @@
+The upcoming list of french learning guides
