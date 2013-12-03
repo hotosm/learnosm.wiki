@@ -14,7 +14,7 @@
 >[Préface de la section avancée] (https://docs.google.com/document/d/1_j7fXCL9e-ZT7aBZwVK3zGwW7a6mWzj__49C2MYGRX8)
 
 >1. [Configuration de PostGIS ] (https://docs.google.com/document/d/1uzI88dmHrYj0dc2EeXzcJFdx3xB7Dvj7wFMoBsu38G4)
->2. [Cartographie avec TileMill] (https://docs.google.com/document/d/1QS8DZIgJMyCG8AA9uvBs_F-seIfUEaP-hklzt_hAy_Qt)
+>2. [Cartographie avec TileMill] (https://docs.google.com/document/d/1QS8DZIgJMyCG8AA9uvBs_F-seIfUEaP-hklzt_hAy_Q)
 >3. [Intégrer des cartes dans un siteweb] (https://docs.google.com/document/d/1WjSGlSKA04uuZR2dVCe5hbq0WoEu7-Df0UH_4AT6lPM/edit)
 >4. [Github] (https://docs.google.com/document/d/1-Uu0Getmn7NnlQf9b3S_egIOr_x8GKg-Vq-_xecDitU/edit)
 >5. [Configuration de service WMS] (https://docs.google.com/document/d/1KddIzJTfYp_TH9OFHeQXTELK5bkH6zNv4WYmIfaJVHI/edit)
