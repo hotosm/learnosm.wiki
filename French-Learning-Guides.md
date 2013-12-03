@@ -22,7 +22,7 @@
 >7. [Projections et formats de fichiers] (https://docs.google.com/document/d/1DoCSnvwVZqmx6xVukuA0GfK-g7SwbTkpwFIegWnMaN0)
 >8. [Bases de Données SQLite]
 (https://docs.google.com/document/d/1ElAx6586BopNyqyPOTikuCdz-2tmrtkBh_elMry7hy0)
-
+>9. [Configuration d'une Machine Virtuelle] (https://docs.google.com/document/d/1gcaDVpThKgZ2Y9R25hTGL0tRSkLuAYPYDSAJAXNQ3n4)
 
 ##Annexes
 * [Mapping Partay!] (https://docs.google.com/document/d/1Bx6oKk0o44pUFqfdNItstkFlsUrZLeBvBc0_1pMQMng)
