@@ -1,9 +1,8 @@
-
 ##Intermediaire
 >[Préface de la section intermediare] (https://docs.google.com/document/d/1ppPaLnPkWxGs-yFbdsaXqgb0LmI80Ffn3QpNzaAyKiE)
 
 >1. [Edition avancée] (https://docs.google.com/document/d/12gOOQBoh9HBjCLVk01RB08THvY37pcmHObRsyAGIzVI)
->2. [Résoudre les conflits] (https://docs.google.com/document/d/1MXQrx9LBo56zocj3S0DUt_yo3uzpDsu6TzKjJtM7liAt)
+>2. [Résoudre les conflits] (https://docs.google.com/document/d/1MXQrx9LBo56zocj3S0DUt_yo3uzpDsu6TzKjJtM7liA)
 >3. [ORBVIEW 3: Importer de l’ imagerie satellite sous JOSM] (https://docs.google.com/document/d/1X8osjOwiKUGlzpv-2Gs5jhz40JnGrPKezzK97yIMhSY)
 >4. [Assurance Qualité] (https://docs.google.com/document/d/1yZad2dhsLtEA6QzwWB25lQYIxke_YpO2at5smN66eEE)
 >5. [Le Gestionnaire des Tâches] (https://docs.google.com/document/d/1sOTXyjDetxd1oK6kcY-dOzEwDVTrTUPG_LSsVSFd-hk)
