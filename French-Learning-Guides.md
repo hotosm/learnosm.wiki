@@ -1,5 +1,5 @@
-##Intermediaire
->[Préface de la section intermediare] (https://docs.google.com/document/d/1ppPaLnPkWxGs-yFbdsaXqgb0LmI80Ffn3QpNzaAyKiE)
+##Intermédiaire
+>[Introduction] (https://docs.google.com/document/d/1ppPaLnPkWxGs-yFbdsaXqgb0LmI80Ffn3QpNzaAyKiE)
 
 >1. [Edition avancée] (https://docs.google.com/document/d/12gOOQBoh9HBjCLVk01RB08THvY37pcmHObRsyAGIzVI)
 >2. [Résoudre les conflits] (https://docs.google.com/document/d/1MXQrx9LBo56zocj3S0DUt_yo3uzpDsu6TzKjJtM7liA)
