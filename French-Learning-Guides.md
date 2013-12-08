@@ -8,7 +8,7 @@
 >5. [Le Gestionnaire des Tâches] (https://docs.google.com/document/d/1sOTXyjDetxd1oK6kcY-dOzEwDVTrTUPG_LSsVSFd-hk)
 >6. [Editer le Wiki] (https://docs.google.com/document/d/1pmNx0spmm0IRu0cy6yiHGpUcQA0bE4QeLtU7-hAVM6g)
 >7. [XML et les modèles d’attributs JOSM] (https://docs.google.com/document/d/13wLUZa5rjeHtUpWJ1srweDFxc2Y_aTpqPwlNPrPeZNc)
->8. [Configuration du Stockage de Données Séparé] (https://docs.google.com/document/d/1mKKZei_sHc9IiMqLBmDmNXM--L0tQCuJmhSaGkQgCi0)
+>8. [Utiliser le Stockage de Données Séparé] (https://docs.google.com/document/d/1mKKZei_sHc9IiMqLBmDmNXM--L0tQCuJmhSaGkQgCi0)
 
 ##Avancé
 >[Préface de la section avancée] (https://docs.google.com/document/d/1_j7fXCL9e-ZT7aBZwVK3zGwW7a6mWzj__49C2MYGRX8)
