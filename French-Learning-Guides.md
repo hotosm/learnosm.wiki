@@ -19,7 +19,7 @@
 >4. [Partage de projets en ligne avec Github] (https://docs.google.com/document/d/1-Uu0Getmn7NnlQf9b3S_egIOr_x8GKg-Vq-_xecDitU)
 >5. [Configuration de service WMS] (https://docs.google.com/document/d/1KddIzJTfYp_TH9OFHeQXTELK5bkH6zNv4WYmIfaJVHI)
 >6. [Configuration du Stockage de Données Séparé] (https://docs.google.com/document/d/18hG88DceB2Qjx_vh1WV91kiDVIfyXEnclT3Zwt4AWYU)
->7. [Projections et formats de fichiers] (https://docs.google.com/document/d/1DoCSnvwVZqmx6xVukuA0GfK-g7SwbTkpwFIegWnMaN0)
+>7. [Systèmes de référence spatiale et formats des fichiers] (https://docs.google.com/document/d/1DoCSnvwVZqmx6xVukuA0GfK-g7SwbTkpwFIegWnMaN0)
 >8. [Bases de Données SQLite]
 (https://docs.google.com/document/d/1ElAx6586BopNyqyPOTikuCdz-2tmrtkBh_elMry7hy0)
 
