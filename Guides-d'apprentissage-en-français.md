@@ -11,7 +11,7 @@
 >8. [Utiliser le Stockage de Données Séparé] (https://docs.google.com/document/d/1mKKZei_sHc9IiMqLBmDmNXM--L0tQCuJmhSaGkQgCi0)
 
 ##Avancé
->[Préface de la section avancée] (https://docs.google.com/document/d/1_j7fXCL9e-ZT7aBZwVK3zGwW7a6mWzj__49C2MYGRX8)
+>[Introduction] (https://docs.google.com/document/d/1_j7fXCL9e-ZT7aBZwVK3zGwW7a6mWzj__49C2MYGRX8)
 
 >1. [Configuration de PostGIS ] (https://docs.google.com/document/d/1uzI88dmHrYj0dc2EeXzcJFdx3xB7Dvj7wFMoBsu38G4)
 >2. [Cartographie avec TileMill] (https://docs.google.com/document/d/1QS8DZIgJMyCG8AA9uvBs_F-seIfUEaP-hklzt_hAy_Q)
