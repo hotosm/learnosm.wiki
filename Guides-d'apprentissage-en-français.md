@@ -22,7 +22,3 @@
 >7. [Systèmes de référence spatiale et formats des fichiers] (https://docs.google.com/document/d/1DoCSnvwVZqmx6xVukuA0GfK-g7SwbTkpwFIegWnMaN0)
 >8. [Bases de Données SQLite]
 (https://docs.google.com/document/d/1ElAx6586BopNyqyPOTikuCdz-2tmrtkBh_elMry7hy0)
-
-##Annexes
-* [Mapping Partay!] (https://docs.google.com/document/d/1Bx6oKk0o44pUFqfdNItstkFlsUrZLeBvBc0_1pMQMng)
-* [Ressources utiles] (https://docs.google.com/document/d/1Z7KUEGtYQRmuHf0aD9e5cDyrrv1ZMth7WQ5hqOYKUiM)
