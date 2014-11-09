@@ -58,9 +58,9 @@ INTERMEDIATE
 >* [Intermediate Quiz 1](https://docs.google.com/document/d/1NUMLR6t_k_ZKXLWxrvc3YiBH7Eqc96MHA7o5V3Piq68/edit)
 >* [Intermediate Quiz 1 Answers] (https://docs.google.com/a/hotosm.org/document/d/1Ub3nzS_L2bjW_I7w41-ujV-ImJ9zNjaCPxdaES5Pp18/edit)
 >* [Intermediate Quiz 2](https://docs.google.com/a/hotosm.org/document/d/1d2Q549j-vHztYFyf1q6yM0y6zfukXsolwAmCl5M1z3E/edit)
->* [Intermediate Quiz 2 Answers] (https://drive.google.com/a/hotosm.org/#folders/0BxL7KIe6wH_4a1F0T2FLOVFLUjQ)
+>* [Intermediate Quiz 2 Answers] (https://docs.google.com/document/d/12HBo6cqj7gsun9VNhWYtee-qp4_r6f92XFI5C7WL3_c/edit)
 >* [Final Countdown... I mean test](https://docs.google.com/a/hotosm.org/document/d/1V1r9itbAXmw61d9SGMpt6CiRrBny8y65t3S5TfB7bNQ/edit)
->* [Intermediate Test Answers] (https://docs.google.com/a/hotosm.org/document/d/1_EkaiE8U3C7qYDNO15OaRHcytUf5WIDAYbhoUde6cJ4/edit#)
+>* [Intermediate Test Answers] (https://docs.google.com/document/d/1Y1D4XCwcXMZWSrRxCTI8g3SducTKnGqWYaXhNuzA9Fs/edit)
 
 ADVANCED
 ---------
