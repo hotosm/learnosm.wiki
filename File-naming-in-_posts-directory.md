@@ -1,6 +1,6 @@
 **Note: for any content in other language, follow the english posts as a template.**
 
-Each language has its own folder in the [`_posts`](https://github.com/hotosm/learnosm/tree/gh-pages/_posts) directory. For bookkeeping, each language should have their own folder. For example, all the English content are in [`_posts/en/`](https://github.com/hotosm/learnosm/tree/gh-pages/_posts/en).
+Each language has its own folder in the [`_posts`](https://github.com/hotosm/learnosm/tree/gh-pages/_posts) directory. For bookkeeping, each language should have their own folder. For example, all the English content are in [`_posts/en/`](https://github.com/hotosm/learnosm/tree/gh-pages/_posts/en) or for French you could have [_posts/fr/xx](https://github.com/hotosm/learnosm/tree/gh-pages/_posts/fr/xx).
 
 Each section of the site, or category, also has a folder. For example, the chapters in the beginner guide section would be in [`_posts/en/beginner`](https://github.com/hotosm/learnosm/tree/gh-pages/_posts/en/beginner)
 
