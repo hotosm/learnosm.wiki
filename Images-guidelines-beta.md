@@ -7,6 +7,7 @@ But I prefer to avoid language subfolder and use a language extension (See [Cont
 
 If an image is _"neutral language"_ (like a picture of a mapper using a gps receiver) all "translations" use the "english" image (`/images/gps/mapper-holding-a-gps-receiver.png`)
 
+See also https://github.com/Nick-Tallguy/Testing_learnosm/issues/9
 
 -------------------------------------------------------------------------------------------------------
 The width of the images should not be over 520px. While there is no obvious advantage to have all images in `.png` format, it does make batch changes easier when doing batch processing. Most screenshots are by default in `.png`. The takeaway: Use `.png` whenever possible.
