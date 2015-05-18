@@ -1,9 +1,14 @@
-All images are stored in the [images](https://github.com/hotosm/learnosm/tree/gh-pages/images) folder to which the markdown posts link. For clarity, the images are named following the scheme below:
+This guide requires updating. Most of the discussion is in https://github.com/hotosm/learnosm/issues/306, but the basic structure for images, as a quick note is (paste of comments by pyrog):
 
-`lang_guide_chapter_imageXX.png` [1]
+But I prefer to avoid language subfolder and use a language extension (See [Content negotiation](http://httpd.apache.org/docs/2.4/en/content-negotiation.html#naming) concept).
 
-for example: `nl_beg_ch3_image06.png`
+`/images/remote/iD_01.png` for the english version
+`/images/remote/iD_01.fr.png`
 
+If an image is _"neutral language"_ (like a picture of a mapper using a gps receiver) all "translations" use the "english" image (`/images/gps/mapper-holding-a-gps-receiver.png`)
+
+
+-------------------------------------------------------------------------------------------------------
 The width of the images should not be over 520px. While there is no obvious advantage to have all images in `.png` format, it does make batch changes easier when doing batch processing. Most screenshots are by default in `.png`. The takeaway: Use `.png` whenever possible.
 
 If you are not familiar working with command line tools, feel free to manually tweak the images with the software of your choice. Both PC and Mac should have default image editing software. You can also use an open source image editor such as [Seashore](ge.net/The_Seashore_Project/About.html).
