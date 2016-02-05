@@ -1,20 +1,50 @@
-This guide requires updating. Most of the discussion is in https://github.com/hotosm/learnosm/issues/306, but the basic structure for images, as a quick note is (paste of comments by pyrog):
+# Images in LearnOSM
 
-But I prefer to avoid language subfolder and use a language extension (See [Content negotiation](http://httpd.apache.org/docs/2.4/en/content-negotiation.html#naming) concept).
+Thank you for helping to grow this resource.  
+The following best practices are recommended for image size and naming standards.
 
-`/images/remote/iD_01.png` for the english version
-`/images/remote/iD_01.fr.png`
+## Image Uploads
 
-If an image is _"neutral language"_ (like a picture of a mapper using a gps receiver) all "translations" use the "english" image (`/images/gps/mapper-holding-a-gps-receiver.png`)
+1. The longest side of any image should not be over 520 px.  
+2. Where possible the image should be saved in .png format.
 
-See also https://github.com/Nick-Tallguy/Testing_learnosm/issues/9
 
--------------------------------------------------------------------------------------------------------
-The width of the images should not be over 520px. While there is no obvious advantage to have all images in `.png` format, it does make batch changes easier when doing batch processing. Most screenshots are by default in `.png`. The takeaway: Use `.png` whenever possible.
+##Folder Identification
 
-If you are not familiar working with command line tools, feel free to manually tweak the images with the software of your choice. Both PC and Mac should have default image editing software. You can also use an open source image editor such as [Seashore](ge.net/The_Seashore_Project/About.html).
+In an organization wide effort to prevent duplicates please assign your images accordingly.
 
-### 1. How images are linked in the markdown post
+1. All images are stored in the folder:   **/images**
+
+2. And then in a subfolder with the same name as the chapter document referring to it:
+
+    * _/images/beginner/_
+    * _/images/coordination/_
+    * _/images/mobile-mapping/example-fieldpapers.png_
+    * _/images/mobile-mapping/example-fieldpapers.fr.png_
+
+###Using Neutral Language
+All "translations" use the "english" image.
+
+**Image:** a picture of a gps receiver
+
+
+    /images/mobile-mapping/gps-receiver.png
+
+
+###Using Language Extensions
+
+
+If the image contains important text or cultural meaning . Please use the the locale language code i.e. _es - Spanish, en - English, de - German_, etc.
+
+**Image:** a picture of a gps receiver, but the text is in French
+
+    /images/mobile-mapping/gps-receiver.fr.png
+
+
+###Archived systems
+There have been many other methods of filing images, and at present there are many duplicate images. Please ensure you are using the filing system outlined above - we are gradually updating all of the images & will be deleting the duplicates as they are located.
+
+###Alternative version of images & the link within the _posts folder
 
 This is the format of the link. What goes in the `[]` will show on hover.
 
