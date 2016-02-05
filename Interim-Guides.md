@@ -2,7 +2,7 @@ There are something in the region of 100 guides in [Learnosm](http://learnosm.or
 
 For instance, go to [Putting Maps on a Website with Mapbox](http://learnosm.org/en/map-design/mapbox/), then click on the link for [French](http://learnosm.org/fr/map-design/mapbox/) and you will see a web page indicating **404:Page Not Found**, which is not particularly helpful as you now do not know which languages that particular guide may be available in. Furthermore, if you start in French on the site, and search for **Putting Maps on a Website with Mapbox** you will receive no hits. 
 
-Interim Guides are being created to improve this situation. For instance, in any language, search for **wiki** and you will get a hit for **Editing the OSM Wiki**, which when clicked on will display a [Page similar to this Russian version](http://nick-tallguy.github.io/ru/intermediate/editing-the-wiki/). You can now see which languages the guide is available in, and chose something that may help you. Furthermore there is a short link to the [Transifex site ](https://www.transifex.com) where our translations are taking place. So, instead of a broken link, we now have information helping to solve our problem, and we have information on how we can help to translate the site. 
+Interim Guides are being created to improve this situation. For instance, in any language, search for **wiki** and you will get a hit for **Editing the OSM Wiki**, which when clicked on will display a [Page similar to this Russian version](http://learnosm.org/ru/intermediate/editing-the-wiki/). You can now see which languages the guide is available in, and chose something that may help you. Furthermore there is a short link to the [Transifex site ](https://www.transifex.com) where our translations are taking place. So, instead of a broken link, we now have information helping to solve our problem, and we have information on how we can help to translate the site. 
 
 The Aim
 -------  
@@ -14,11 +14,11 @@ Producing an Interim Guide using the GitHub website tools
 ---------------------------------------------------------
 These instructions are based upon the short [Github Guide to Editing Files](https://help.github.com/articles/editing-files-in-another-user-s-repository/)  
 
-Initially navigate to [one of the existing interim guides, such as this one for updating the wiki](https://github.com/Nick-Tallguy/Nick-Tallguy.github.io/blob/master/_posts/en/intermediate/0300-12-25-editing-the-wiki.md), click on the pencil symbol so you see the file in its raw state, and copy & paste the entire file contents into a text editor such as notepad or gedit. Chose a name for it such as interim.txt & save it.  
+Initially navigate to [one of the existing interim guides, such as this one for updating the wiki](https://github.com/hotosm/learnosm/blob/gh-pages/_posts/en/intermediate/0300-12-25-editing-the-wiki.md), click on the pencil symbol so you see the file in its raw state, and copy & paste the entire file contents into a text editor such as notepad or gedit. Chose a name for it such as interim.txt & save it.  
 
 Look at the [site audit spreadsheet](https://docs.google.com/spreadsheets/d/1NlJHTYAYpyyF5o9D8UMAsSzFG7lHY2cIi2mzncx530w/edit?usp=sharing) and establish which guide you would like to produce an interim guide for.  
 
-Establish which languages that guide is actually available in, and navigate to one of the existing guides on [the staging site on Github](https://github.com/Nick-Tallguy/Nick-Tallguy.github.io). Navigate to the file for an existing guide - I'm showing the Tasking Manager in this example (_posts/en/coordination/0500-10-25-tasking-manager.md) by clicking on _posts then the two letter code for the language where a guide already exists, for instance en - I'm going to choose /coordination/ and the file 0500-10-25-tasking-manager.md. When the guide displays it's header will look something like this (after you've clicked on the pencil symbol)  
+Establish which languages that guide is actually available in, and navigate to one of the existing guides on [Github](https://github.com/hotosm/learnosm). Navigate to the file for an existing guide - I'm showing the Tasking Manager in this example (_posts/en/coordination/0500-10-25-tasking-manager.md) by clicking on _posts then the two letter code for the language where a guide already exists, for instance en - I'm going to choose /coordination/ and the file 0500-10-25-tasking-manager.md. When the guide displays it's header will look something like this (after you've clicked on the pencil symbol)  
 
     ---  
     layout: doc  
@@ -110,7 +110,7 @@ If the guide is available in other languages as well, I add this information to 
 
 Navigate to where you wish to insert the guide  
 
-[_posts/fr/coordination/](https://github.com/Nick-Tallguy/Nick-Tallguy.github.io/tree/master/_posts/fr/coordination) and click on the **+** symbol to insert a new file.  
+[_posts/fr/coordination/](https://github.com/hotosm/learnosm/tree/master/_posts/fr/coordination) and click on the **+** symbol to insert a new file.  
 
 You will need to name your new file - the same as the original in the English section = **0500-10-25-tasking-manager.md**  
 
