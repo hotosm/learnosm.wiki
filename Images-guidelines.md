@@ -9,7 +9,7 @@ The following best practices are recommended for image size and naming standards
 2. Where possible the image should be saved in .png format.
 
 
-##Folder Identification
+## Folder Identification
 
 In an organization wide effort to prevent duplicates please assign your images accordingly.
 
@@ -22,7 +22,7 @@ In an organization wide effort to prevent duplicates please assign your images a
     * _/images/mobile-mapping/example-fieldpapers.png_
     * _/images/mobile-mapping/example-fieldpapers.fr.png_
 
-###Using Neutral Language
+### Using Neutral Language
 All "translations" use the "english" image.
 
 **Image:** a picture of a gps receiver
@@ -31,7 +31,7 @@ All "translations" use the "english" image.
     /images/mobile-mapping/gps-receiver.png
 
 
-###Using Language Extensions
+### Using Language Extensions
 
 
 If the image contains important text or cultural meaning . Please use the the locale language code i.e. _es - Spanish, en - English, de - German_, etc.
@@ -41,10 +41,10 @@ If the image contains important text or cultural meaning . Please use the the lo
     /images/mobile-mapping/gps-receiver.fr.png
 
 
-###Archived systems
+### Archived systems
 There have been many other methods of filing images, and at present there are many duplicate images. Please ensure you are using the filing system outlined above - we are gradually updating all of the images & will be deleting the duplicates as they are located.
 
-###Alternative version of images & the link within the _posts folder
+### Alternative version of images & the link within the _posts folder
 
 This is the format of the link. What goes in the `[]` will show on hover.
 
